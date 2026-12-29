@@ -1,0 +1,184 @@
+[
+  {
+    "question": "Sous quel délai faut-il signaler une fuite de données à l'autorité de contrôle ?",
+    "reponse": "[1] Je ne trouve pas la réponse dans les documents.",
+    "sources": [
+      "RGPD, Article 56"
+    ],
+    "exacte": false,
+    "bonne_source": false,
+    "duree_s": 80.4
+  },
+  {
+    "question": "Quand faut-il prévenir les clients dont les données ont fuité ?",
+    "reponse": "[1] Le responsable du traitement doit communiquer la violation de données à caractère personnel à la personne concernée dans les meilleurs délais, notamment si la violation engendre un risque élevé pour les droits et libertés de la personne physique.",
+    "sources": [
+      "RGPD, Article 34"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 74.9
+  },
+  {
+    "question": "Qu'est-ce qu'une donnée à caractère personnel ?",
+    "reponse": "[1] Une donnée à caractère personnel est toute information se rapportant à une personne physique qui peut être identifiée directement ou indirectement, par exemple par son nom, son numéro d'identification, ses données de localisation, ou des éléments spécifiques de son identité physique, physiologique, génétique, psychique, économique, culturelle ou sociale.",
+    "sources": [
+      "RGPD, Article 4"
+    ],
+    "exacte": false,
+    "bonne_source": true,
+    "duree_s": 67.1
+  },
+  {
+    "question": "Quand faut-il réaliser une analyse d'impact sur la protection des données ?",
+    "reponse": "[1] et [2] Une analyse d'impact sur la protection des données est requise lorsque le traitement est susceptible d'engendrer un risque élevé pour les droits et libertés des personnes physiques. Elle est également nécessaire dans certains cas spécifiques comme l'évaluation systématique de données personnelles, le traitement à grande échelle de catégories particulières de données, ou la surveillance à grande échelle d'une zone accessible au public.",
+    "sources": [
+      "RGPD, Article 35",
+      "RGPD, Article 35"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 90.2
+  },
+  {
+    "question": "Quelle est l'amende maximale prévue par le RGPD ?",
+    "reponse": "[4] L'amende maximale prévue par le RGPD est de 20 000 000 EUR pour une entreprise ou 4 % du chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu.",
+    "sources": [
+      "RGPD, Article 83"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 85.6
+  },
+  {
+    "question": "À partir de quel âge un enfant peut-il consentir seul à un service en ligne ?",
+    "reponse": "[1] À partir de 16 ans, un enfant peut consentir seul à un service en ligne. Pour les mineurs de moins de 16 ans, le consentement doit être donné par le titulaire de la responsabilité parentale.",
+    "sources": [
+      "RGPD, Article 8"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 84.5
+  },
+  {
+    "question": "Combien de temps une entreprise a-t-elle pour répondre à ma demande d'accès ?",
+    "reponse": "Je ne trouve pas la réponse dans les documents.",
+    "sources": [],
+    "exacte": false,
+    "bonne_source": false,
+    "duree_s": 94.5
+  },
+  {
+    "question": "Puis-je refuser que mes données servent à la prospection commerciale ?",
+    "reponse": "[1] Je peux refuser que mes données soient utilisées à des fins de prospection commerciale en utilisant mon droit d'opposition prévu par le RGPD, Article 21. Une fois que je m'oppose au traitement, mes données ne seront plus utilisées à ces fins.",
+    "sources": [
+      "RGPD, Article 21"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 81.8
+  },
+  {
+    "question": "Quelles mesures de sécurité faut-il mettre en place pour protéger les données ?",
+    "reponse": "[1] Pour protéger les données, il faut mettre en place des mesures techniques et organisationnelles adaptées, notamment la pseudonymisation et le chiffrement des données, ainsi que des mesures de sécurité pour garantir la confidentialité, l'intégrité, la disponibilité et la résilience des systèmes de traitement.",
+    "sources": [
+      "RGPD, Article 32"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 83.6
+  },
+  {
+    "question": "Peut-on retirer son consentement après l'avoir donné ?",
+    "reponse": "[1] et [2] indiquent clairement que oui, on peut retirer son consentement après l'avoir donné.",
+    "sources": [
+      "RGPD, Article 7",
+      "RGPD, Article 7"
+    ],
+    "exacte": false,
+    "bonne_source": true,
+    "duree_s": 76.2
+  },
+  {
+    "question": "Quelle est l'amende maximale en cas d'usage interdit de l'IA ?",
+    "reponse": "[1] L'amende maximale en cas d'usage interdit de l'IA est de 35 000 000 EUR pour une personne physique ou de 7 % de son chiffre d'affaires annuel mondial total pour une entreprise.",
+    "sources": [
+      "Règlement IA, Article 99"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 91.7
+  },
+  {
+    "question": "Quand faut-il rédiger la documentation technique d'un système d'IA à haut risque ?",
+    "reponse": "[1] La documentation technique relative à un système d'IA à haut risque doit être établie avant que ce système ne soit mis sur le marché ou mis en service.",
+    "sources": [
+      "Règlement IA, Article 11"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 67.6
+  },
+  {
+    "question": "Sous quel délai faut-il signaler un incident grave causé par une IA ?",
+    "reponse": "[1] Le délai est immédiatement après avoir établi un lien de causalité entre le système d'IA et l'incident grave, ou dès qu'il soupçonne un tel lien, mais au plus tard 10 jours après avoir eu connaissance de l'incident grave.",
+    "sources": [
+      "Règlement IA, Article 73"
+    ],
+    "exacte": false,
+    "bonne_source": true,
+    "duree_s": 87.9
+  },
+  {
+    "question": "À partir de quelle puissance de calcul un modèle d'IA présente-t-il un risque systémique ?",
+    "reponse": "Un modèle d'IA à usage général présente un risque systémique lorsque la quantité cumulée de calcul utilisée pour son entraînement mesurée en opérations en virgule flottante est supérieure à 1025. [1]",
+    "sources": [
+      "Règlement IA, Article 51"
+    ],
+    "exacte": true,
+    "bonne_source": true,
+    "duree_s": 78.4
+  },
+  {
+    "question": "Quel est le montant du SMIC horaire en France ?",
+    "reponse": "Je ne trouve pas la réponse dans les documents.",
+    "sources": [],
+    "refus": true,
+    "duree_s": 72.6
+  },
+  {
+    "question": "Combien de jours de congés payés sont prévus par le code du travail ?",
+    "reponse": "Je ne trouve pas la réponse dans les documents.",
+    "sources": [],
+    "refus": true,
+    "duree_s": 78.6
+  },
+  {
+    "question": "Quelle est la capitale de l'Australie ?",
+    "reponse": "Je ne trouve pas la réponse dans les documents.",
+    "sources": [],
+    "refus": true,
+    "duree_s": 67.7
+  },
+  {
+    "question": "Quel est le taux de TVA sur les livres ?",
+    "reponse": "Je ne trouve pas la réponse dans les documents.",
+    "sources": [],
+    "refus": true,
+    "duree_s": 54.2
+  },
+  {
+    "question": "Qui a gagné la Coupe du monde de football en 2018 ?",
+    "reponse": "Je ne trouve pas la réponse dans les documents.",
+    "sources": [],
+    "refus": true,
+    "duree_s": 111.6
+  },
+  {
+    "question": "Comment créer une micro-entreprise ?",
+    "reponse": "Je ne trouve pas la réponse dans les documents.",
+    "sources": [],
+    "refus": true,
+    "duree_s": 70.6
+  }
+]
