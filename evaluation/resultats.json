@@ -21,7 +21,7 @@
   "reponses": {
     "modele": "qwen2.5:3b",
     "questions": 14,
-    "reponses_exactes": 9,
+    "reponses_exactes": 8,
     "bonne_source_citee": 12,
     "questions_hors_sujet": 6,
     "refus_corrects": 6,

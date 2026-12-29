@@ -40,7 +40,7 @@
     {"question": "Qui doit évaluer l'impact d'une IA sur les droits fondamentaux ?", "sources": ["Règlement IA, Article 27"]},
     {"question": "Qu'est-ce qu'un bac à sable réglementaire de l'IA ?", "sources": ["Règlement IA, Article 57", "Règlement IA, Article 3"]},
     {"question": "Sous quel délai faut-il signaler un incident grave causé par une IA ?", "sources": ["Règlement IA, Article 73"], "attendu": ["15 jours"]},
-    {"question": "À partir de quelle puissance de calcul un modèle d'IA présente-t-il un risque systémique ?", "sources": ["Règlement IA, Article 51"], "attendu": ["10^25", "1025", "10 25", "10²⁵"]},
+    {"question": "À partir de quelle puissance de calcul un modèle d'IA présente-t-il un risque systémique ?", "sources": ["Règlement IA, Article 51"], "attendu": ["10^25", "10²⁵"]},
     {"question": "Que doivent faire les fournisseurs de modèles d'IA à usage général ?", "sources": ["Règlement IA, Article 53"]},
     {"question": "Quel est le rôle du Comité européen de l'intelligence artificielle ?", "sources": ["Règlement IA, Article 65", "Règlement IA, Article 66"]},
     {"question": "Où apposer le marquage CE sur un système d'IA à haut risque ?", "sources": ["Règlement IA, Article 48"]}
